@@ -1,0 +1,197 @@
+[
+    {
+        "id": 1,
+        "title": "iPhone 12",
+        "category": "Mobile",
+        "condition": "Good",
+        "age_months": 24,
+        "asking_price": 35000,
+        "suggested_price_range": [
+            13104,
+            16016
+        ],
+        "reasoning": "Adjusted from asking price 35000 based on age 24 months and condition Good."
+    },
+    {
+        "id": 2,
+        "title": "Redmi Note 11",
+        "category": "Mobile",
+        "condition": "Like New",
+        "age_months": 8,
+        "asking_price": 11000,
+        "suggested_price_range": [
+            8316,
+            10164
+        ],
+        "reasoning": "Adjusted from asking price 11000 based on age 8 months and condition Like New."
+    },
+    {
+        "id": 3,
+        "title": "OnePlus Nord 2",
+        "category": "Mobile",
+        "condition": "Fair",
+        "age_months": 30,
+        "asking_price": 15000,
+        "suggested_price_range": [
+            3240,
+            3960
+        ],
+        "reasoning": "Adjusted from asking price 15000 based on age 30 months and condition Fair."
+    },
+    {
+        "id": 4,
+        "title": "Dell Inspiron Laptop",
+        "category": "Laptop",
+        "condition": "Good",
+        "age_months": 36,
+        "asking_price": 28000,
+        "suggested_price_range": [
+            6048,
+            7392
+        ],
+        "reasoning": "Adjusted from asking price 28000 based on age 36 months and condition Good."
+    },
+    {
+        "id": 5,
+        "title": "HP Pavilion Gaming",
+        "category": "Laptop",
+        "condition": "Like New",
+        "age_months": 12,
+        "asking_price": 45000,
+        "suggested_price_range": [
+            30780,
+            37620
+        ],
+        "reasoning": "Adjusted from asking price 45000 based on age 12 months and condition Like New."
+    },
+    {
+        "id": 6,
+        "title": "Samsung Galaxy S21",
+        "category": "Mobile",
+        "condition": "Good",
+        "age_months": 20,
+        "asking_price": 32000,
+        "suggested_price_range": [
+            13824,
+            16896
+        ],
+        "reasoning": "Adjusted from asking price 32000 based on age 20 months and condition Good."
+    },
+    {
+        "id": 7,
+        "title": "Nike Air Max Shoes",
+        "category": "Fashion",
+        "condition": "Like New",
+        "age_months": 6,
+        "asking_price": 4000,
+        "suggested_price_range": [
+            3168,
+            3872
+        ],
+        "reasoning": "Adjusted from asking price 4000 based on age 6 months and condition Like New."
+    },
+    {
+        "id": 8,
+        "title": "Sofa Set",
+        "category": "Furniture",
+        "condition": "Good",
+        "age_months": 48,
+        "asking_price": 12000,
+        "suggested_price_range": [
+            2592,
+            3168
+        ],
+        "reasoning": "Adjusted from asking price 12000 based on age 48 months and condition Good."
+    },
+    {
+        "id": 9,
+        "title": "LG Smart TV 43 inch",
+        "category": "Electronics",
+        "condition": "Good",
+        "age_months": 18,
+        "asking_price": 22000,
+        "suggested_price_range": [
+            10137,
+            12390
+        ],
+        "reasoning": "Adjusted from asking price 22000 based on age 18 months and condition Good."
+    },
+    {
+        "id": 10,
+        "title": "Canon EOS 200D Camera",
+        "category": "Camera",
+        "condition": "Like New",
+        "age_months": 14,
+        "asking_price": 32000,
+        "suggested_price_range": [
+            20736,
+            25344
+        ],
+        "reasoning": "Adjusted from asking price 32000 based on age 14 months and condition Like New."
+    },
+    {
+        "id": 11,
+        "title": "MacBook Air 2020",
+        "category": "Laptop",
+        "condition": "Good",
+        "age_months": 30,
+        "asking_price": 55000,
+        "suggested_price_range": [
+            15840,
+            19360
+        ],
+        "reasoning": "Adjusted from asking price 55000 based on age 30 months and condition Good."
+    },
+    {
+        "id": 12,
+        "title": "Motorola G60",
+        "category": "Mobile",
+        "condition": "Fair",
+        "age_months": 28,
+        "asking_price": 9000,
+        "suggested_price_range": [
+            2137,
+            2612
+        ],
+        "reasoning": "Adjusted from asking price 9000 based on age 28 months and condition Fair."
+    },
+    {
+        "id": 13,
+        "title": "Wooden Dining Table",
+        "category": "Furniture",
+        "condition": "Good",
+        "age_months": 40,
+        "asking_price": 15000,
+        "suggested_price_range": [
+            3240,
+            3960
+        ],
+        "reasoning": "Adjusted from asking price 15000 based on age 40 months and condition Good."
+    },
+    {
+        "id": 14,
+        "title": "Adidas Ultraboost Shoes",
+        "category": "Fashion",
+        "condition": "Like New",
+        "age_months": 10,
+        "asking_price": 5000,
+        "suggested_price_range": [
+            3600,
+            4400
+        ],
+        "reasoning": "Adjusted from asking price 5000 based on age 10 months and condition Like New."
+    },
+    {
+        "id": 15,
+        "title": "PlayStation 4",
+        "category": "Electronics",
+        "condition": "Good",
+        "age_months": 60,
+        "asking_price": 18000,
+        "suggested_price_range": [
+            3888,
+            4752
+        ],
+        "reasoning": "Adjusted from asking price 18000 based on age 60 months and condition Good."
+    }
+]
